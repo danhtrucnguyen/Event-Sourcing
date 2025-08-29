@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{19BDDA0E-2D3A-4CB8-B78E-A0A2D7AFDA58}") = "ECom.ES.Api", "src\ECom.ES.Api\ECom.ES.Api.csproj", "{6B385421-79F2-4BA5-BBA5-84AA4B965147}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6B385421-79F2-4BA5-BBA5-84AA4B965147}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B385421-79F2-4BA5-BBA5-84AA4B965147}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B385421-79F2-4BA5-BBA5-84AA4B965147}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B385421-79F2-4BA5-BBA5-84AA4B965147}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

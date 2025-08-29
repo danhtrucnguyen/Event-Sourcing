@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\api\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\api\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\readmodel\\ordersummaryprojection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\readmodel\\ordersummaryprojection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\infrastructure\\eventstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\infrastructure\\eventstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\infrastructure\\eventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\infrastructure\\eventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\domain\\orderaggregate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\domain\\orderaggregate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\domain\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\domain\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\domain\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\domain\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|c:\\users\\admin\\source\\repos\\eventsourcing\\ecomes\\src\\ecom.es.api\\application\\commandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B385421-79F2-4BA5-BBA5-84AA4B965147}|src\\ECom.ES.Api\\ECom.ES.Api.csproj|solutionrelative:src\\ecom.es.api\\application\\commandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Program.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:53:25.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventStore.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Infrastructure\\EventStore.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\Infrastructure\\EventStore.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Infrastructure\\EventStore.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\Infrastructure\\EventStore.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:53:15.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventBus.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Infrastructure\\EventBus.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\Infrastructure\\EventBus.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Infrastructure\\EventBus.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\Infrastructure\\EventBus.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:53:13.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderAggregate.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Domain\\OrderAggregate.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\Domain\\OrderAggregate.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Domain\\OrderAggregate.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\Domain\\OrderAggregate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:53:05.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CommandHandlers.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Application\\CommandHandlers.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\Application\\CommandHandlers.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Application\\CommandHandlers.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\Application\\CommandHandlers.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:52:57.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderSummaryProjection.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\ReadModel\\OrderSummaryProjection.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\ReadModel\\OrderSummaryProjection.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\ReadModel\\OrderSummaryProjection.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\ReadModel\\OrderSummaryProjection.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:17:10.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Events.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Domain\\Events.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\Domain\\Events.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Domain\\Events.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\Domain\\Events.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T07:10:26.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Api\\OrdersController.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\Api\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Api\\OrdersController.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\Api\\OrdersController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowE4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T10:40:38.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Commands.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Domain\\Commands.cs",
+              "RelativeDocumentMoniker": "src\\ECom.ES.Api\\Domain\\Commands.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\EventSourcing\\EComES\\src\\ECom.ES.Api\\Domain\\Commands.cs",
+              "RelativeToolTip": "src\\ECom.ES.Api\\Domain\\Commands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T09:20:17.05Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
